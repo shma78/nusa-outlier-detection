@@ -1,0 +1,18 @@
+# Local/generated files
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+data/
+datasets/
+runs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.keras
+*.zip
+*.rar
+.env
+.DS_Store
